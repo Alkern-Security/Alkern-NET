@@ -1,0 +1,10 @@
+node_modules/
+.env
+cache/
+*.log
+.DS_Store
+server/.env
+server/app/
+server/secrets*/
+server/certs/
+server/data/

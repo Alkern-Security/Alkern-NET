@@ -1,0 +1,22 @@
+/* Sign-in page. Colors only as tokens. */
+:root {
+  --indigo: #4a4fd8; --magenta: #a3168f; --base: #0d0a1a; --card: #17132a;
+  --text: #ffffff; --muted: #a8a3c0; --line: #2d2748; --error: #f87171;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; grid-template-rows: 1fr auto; place-items: center; color: var(--text);
+  font: 15px/1.5 "Segoe UI", system-ui, sans-serif;
+  background:
+    radial-gradient(60rem 40rem at 0 0, color-mix(in srgb, var(--indigo) 22%, transparent), transparent),
+    radial-gradient(60rem 40rem at 100% 100%, color-mix(in srgb, var(--magenta) 20%, transparent), transparent), var(--base);
+}
+.card { width: min(26rem, calc(100vw - 2rem)); padding: 2.5rem 2rem; border: 1px solid var(--line); border-radius: 1.25rem; background: var(--card); text-align: center; }
+.logo { width: 4rem; height: 4rem; }
+h1 { margin: 1rem 0 1.75rem; font-size: 1.35rem; font-weight: 700; }
+.message { margin: 0 0 1.25rem; color: var(--error); font-size: .9rem; }
+.button { display: block; padding: .8rem 1rem; border-radius: .8rem; color: var(--text); font-weight: 600; text-decoration: none; background: linear-gradient(90deg, var(--indigo), var(--magenta)); }
+.button:hover { filter: brightness(1.1); }
+.button:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+footer { padding: 1.25rem; color: var(--muted); font-size: .8rem; text-align: center; }

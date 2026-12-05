@@ -1,0 +1,30 @@
+{
+  "name": "netops-web",
+  "private": true,
+  "description": "Alkern NET React front end. Pure JS/WASM toolchain: esbuild-wasm, Tailwind v3, tsc. No native binaries.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "typecheck": "node node_modules/typescript/bin/tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.3.1",
+    "@radix-ui/react-popover": "^1.3.1",
+    "@tanstack/react-query": "^5.107.1",
+    "@tanstack/react-table": "^8.21.3",
+    "@tanstack/react-virtual": "^3.14.29",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.74.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "esbuild-wasm": "^0.28.2",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3"
+  }
+}
